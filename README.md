@@ -18,3 +18,5 @@ Open `docs/index.html` in a browser. Edit the page in `src/page.html`, styles in
 ## Publishing
 
 GitHub Pages serves `docs/` on `main`. Rebuild locally and commit the generated HTML and SVG with any source changes. The two résumé downloads point to the [résumé repository](https://github.com/islaDream/Resume).
+
+Education emblems come from [ICAI](https://cdnicai.s3.ap-south-1.amazonaws.com/images/New%20folder/logo-icai1.png) and the [University of Delhi](https://www.du.ac.in/uploads/du/images/logo-du.png). The LinkedIn code in `docs/linkedin.svg` matches the print résumé. Replace it if the profile URL changes and check the rendered code against the contact link.

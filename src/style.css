@@ -59,3 +59,13 @@ footer p{color:#d9e3df;max-width:515px}
 @media(max-width:740px){
 .wrap{width:88%}.bar{height:auto;flex-wrap:wrap;padding:13px 0;gap:12px}.logo{font-size:32px}.outline{padding:6px 13px;font-size:13px}nav{order:3;width:100%;justify-content:space-between;font-size:13px}.hero,.split{display:flex;flex-direction:column;align-items:stretch;gap:34px}.hero{padding:38px 0 20px;gap:23px}.hero img{width:100%;margin:auto;max-width:460px}.hero p{max-width:none}h1{font-size:min(18vw,95px);margin:21px 0}.actions{margin-top:22px;font-size:14px;gap:22px}.button{padding:10px 16px;gap:12px}.area{padding:34px 0 44px}.label{font-size:10px}.split h2{margin-bottom:18px}h3{font-size:24px}.bottom{font-size:12px}.bottom a:nth-child(2){order:3;width:100%}}
 @media(max-width:385px){.actions{font-size:13px;gap:15px;white-space:nowrap}.button{padding:10px 12px;gap:8px}}
+.degree{display:grid;grid-template-columns:62px 1fr;gap:18px;align-items:start}
+.degree p{margin:0}
+.seal{display:block;width:62px;height:62px;overflow:hidden;margin-top:4px}
+.seal img{display:block;max-width:none}
+.icai img{width:108px;margin:-2px 0 0 -23px}
+.du img{height:60px}
+.contact{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.scan{display:grid;justify-items:center;gap:9px;text-transform:uppercase;font:12px/1.5 monospace;letter-spacing:.09em}
+.scan img{border-radius:6px}
+@media(max-width:620px){.contact{align-items:start;flex-direction:column}.degree{grid-template-columns:48px 1fr;gap:12px}.seal{transform:scale(.76);transform-origin:top left}}
