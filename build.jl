@@ -12,7 +12,8 @@ function cases()
     join(["""<details><summary><span>$name</span><small>$area</small></summary>
     <div>$(fd2html(copy))<a href="https://github.com/JuliaHealth/$name/pull/$pr">View pull request ↗</a></div></details>""" for (name,pr,area,copy) in items],"\n")
 end
-html=replace(read("src/page.html",String),"{{cases}}"=>cases(),"{{style}}"=>read("src/style.css",String))
+include("src/companies.jl")
+html=replace(read("src/page.html",String),"{{companies}}"=>companies(),"{{cases}}"=>cases(),"{{style}}"=>read("src/style.css",String))
 write("docs/index.html",html)
 write("docs/bank.svg",engraving())
 touch("docs/.nojekyll")
