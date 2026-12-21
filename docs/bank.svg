@@ -1,0 +1,1183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 530" fill="none" stroke="#183748" stroke-linejoin="round">
+<defs>
+<pattern id="h" patternUnits="userSpaceOnUse" width="4" height="4"><path d="M0 4L4 0" stroke="#183748" stroke-width=".85"/></pattern>
+<pattern id="brick" patternUnits="userSpaceOnUse" width="32" height="14"><path d="M0 0H32M0 7H32M0 0V7M16 7V14" stroke="#183748" stroke-width=".55"/></pattern>
+<g id="leaf"><path d="M0 0q3 -6 6 -2t6 0m-9 3l6 -2m-3 4l8 -3" stroke-width="1.1"/></g>
+<g id="col">
+<path fill="#faf8f1" d="M-14 0H14L17 183H-17Z"/>
+
+<path d="M-12 0 L-15.0 183" stroke-width="0.85"/>
+<path d="M-10 0 L-12.5 183" stroke-width="0.85"/>
+<path d="M-8 0 L-10.0 183" stroke-width="0.85"/>
+<path d="M-6 0 L-7.5 183" stroke-width="0.85"/>
+<path d="M-4 0 L-5.0 183" stroke-width="0.85"/>
+<path d="M-2 0 L-2.5 183" stroke-width="0.85"/>
+<path d="M0 0 L0.0 183" stroke-width="0.85"/>
+<path d="M2 0 L2.5 183" stroke-width="0.85"/>
+<path d="M4 0 L5.0 183" stroke-width="0.85"/>
+<path d="M6 0 L7.5 183" stroke-width="1.9"/>
+<path d="M8 0 L10.0 183" stroke-width="1.9"/>
+<path d="M10 0 L12.5 183" stroke-width="1.9"/>
+<path d="M12 0 L15.0 183" stroke-width="1.9"/>
+<rect x="-23" y="-7" width="46" height="4" fill="#dadfd7"/>
+<rect x="-21" y="-3" width="42" height="5" fill="#faf8f1"/>
+<rect x="-17" y="2" width="34" height="7" fill="url(#h)"/>
+<rect x="-16" y="10" width="32" height="3" fill="#faf8f1"/>
+<rect x="-17" y="178" width="34" height="4" fill="#dadfd7"/>
+<rect x="-20" y="182" width="40" height="4" fill="#faf8f1"/>
+<rect x="-22" y="186" width="44" height="6" fill="#dadfd7"/>
+<path d="M-20 2q6 15 11 5t-11 -5M20 2q-6 15 -11 5t11 -5" fill="#faf8f1"/>
+</g></defs>
+<circle cx="418" cy="226" r="209" fill="#e9b765" stroke="none"/>
+
+<path d="M135 151 L296 151" stroke-width="0.55"/>
+<path d="M143 154 L274 154" stroke-width="0.55"/>
+<path d="M176 157 L275 157" stroke-width="0.55"/>
+<path d="M156 160 L297 160" stroke-width="0.55"/>
+<path d="M190 163 L265 163" stroke-width="0.55"/>
+<path d="M134 166 L304 166" stroke-width="0.55"/>
+<path d="M155 169 L313 169" stroke-width="0.55"/>
+<path d="M173 172 L288 172" stroke-width="0.55"/>
+<path d="M134 175 L294 175" stroke-width="0.55"/>
+<path d="M143 178 L263 178" stroke-width="0.55"/>
+<path d="M508 101 L600 101" stroke-width="0.55"/>
+<path d="M474 104 L570 104" stroke-width="0.55"/>
+<path d="M521 107 L616 107" stroke-width="0.55"/>
+<path d="M467 110 L576 110" stroke-width="0.55"/>
+<path d="M515 113 L574 113" stroke-width="0.55"/>
+<path d="M502 116 L571 116" stroke-width="0.55"/>
+<path d="M491 119 L609 119" stroke-width="0.55"/>
+<path d="M474 122 L584 122" stroke-width="0.55"/>
+<path d="M524 125 L591 125" stroke-width="0.55"/>
+<path d="M478 128 L581 128" stroke-width="0.55"/>
+<path d="M70 229 L200 229" stroke-width="0.55"/>
+<path d="M48 232 L203 232" stroke-width="0.55"/>
+<path d="M44 235 L179 235" stroke-width="0.55"/>
+<path d="M74 238 L227 238" stroke-width="0.55"/>
+<path d="M48 241 L214 241" stroke-width="0.55"/>
+<path d="M85 244 L224 244" stroke-width="0.55"/>
+<path d="M79 247 L183 247" stroke-width="0.55"/>
+<path d="M51 250 L206 250" stroke-width="0.55"/>
+<path d="M73 253 L224 253" stroke-width="0.55"/>
+<path d="M49 256 L206 256" stroke-width="0.55"/>
+<path d="M550 249 L703 249" stroke-width="0.55"/>
+<path d="M522 252 L695 252" stroke-width="0.55"/>
+<path d="M525 255 L670 255" stroke-width="0.55"/>
+<path d="M517 258 L701 258" stroke-width="0.55"/>
+<path d="M549 261 L675 261" stroke-width="0.55"/>
+<path d="M535 264 L707 264" stroke-width="0.55"/>
+<path d="M524 267 L700 267" stroke-width="0.55"/>
+<path d="M520 270 L708 270" stroke-width="0.55"/>
+<path d="M526 273 L683 273" stroke-width="0.55"/>
+<path d="M490 276 L676 276" stroke-width="0.55"/>
+<path d="M227 68 L264 68" stroke-width="0.55"/>
+<path d="M212 71 L239 71" stroke-width="0.55"/>
+<path d="M203 74 L246 74" stroke-width="0.55"/>
+<path d="M227 77 L244 77" stroke-width="0.55"/>
+<path d="M197 80 L263 80" stroke-width="0.55"/>
+<path d="M172 83 L236 83" stroke-width="0.55"/>
+<path d="M232 86 L236 86" stroke-width="0.55"/>
+<path d="M190 89 L223 89" stroke-width="0.55"/>
+<path d="M220 92 L266 92" stroke-width="0.55"/>
+<path d="M227 95 L241 95" stroke-width="0.55"/>
+<path transform="translate(148 110) scale(1)" d="M-16 -7Q-5 -7 0 0Q4 -10 15 -12Q5 -7 0 3Z" fill="#183748"/>
+<path transform="translate(188 85) scale(0.8)" d="M-16 -7Q-5 -7 0 0Q4 -10 15 -12Q5 -7 0 3Z" fill="#183748"/>
+<path transform="translate(115 76) scale(0.55)" d="M-16 -7Q-5 -7 0 0Q4 -10 15 -12Q5 -7 0 3Z" fill="#183748"/>
+<path transform="translate(568 157) scale(0.68)" d="M-16 -7Q-5 -7 0 0Q4 -10 15 -12Q5 -7 0 3Z" fill="#183748"/>
+<path transform="translate(602 137) scale(1)" d="M-16 -7Q-5 -7 0 0Q4 -10 15 -12Q5 -7 0 3Z" fill="#183748"/>
+<path transform="translate(639 167) scale(0.55)" d="M-16 -7Q-5 -7 0 0Q4 -10 15 -12Q5 -7 0 3Z" fill="#183748"/>
+<circle cx="99" cy="333" r="47" fill="#dadfd7" stroke="none"/>
+<use href="#leaf" x="108" y="322"/>
+<use href="#leaf" x="82" y="297"/>
+<use href="#leaf" x="70" y="303"/>
+<use href="#leaf" x="85" y="357"/>
+<use href="#leaf" x="100" y="331"/>
+<use href="#leaf" x="119" y="316"/>
+<use href="#leaf" x="88" y="304"/>
+<use href="#leaf" x="103" y="368"/>
+<use href="#leaf" x="84" y="291"/>
+<use href="#leaf" x="116" y="324"/>
+<use href="#leaf" x="130" y="320"/>
+<use href="#leaf" x="112" y="305"/>
+<use href="#leaf" x="64" y="309"/>
+<use href="#leaf" x="127" y="364"/>
+<use href="#leaf" x="114" y="309"/>
+<use href="#leaf" x="58" y="356"/>
+<use href="#leaf" x="94" y="337"/>
+<use href="#leaf" x="137" y="340"/>
+<use href="#leaf" x="99" y="346"/>
+<use href="#leaf" x="82" y="367"/>
+<use href="#leaf" x="121" y="328"/>
+<use href="#leaf" x="110" y="376"/>
+<use href="#leaf" x="111" y="354"/>
+<use href="#leaf" x="111" y="316"/>
+<use href="#leaf" x="100" y="308"/>
+<use href="#leaf" x="79" y="308"/>
+<use href="#leaf" x="86" y="360"/>
+<use href="#leaf" x="85" y="316"/>
+<use href="#leaf" x="88" y="361"/>
+<use href="#leaf" x="116" y="373"/>
+<use href="#leaf" x="124" y="362"/>
+<use href="#leaf" x="102" y="315"/>
+<use href="#leaf" x="120" y="355"/>
+<use href="#leaf" x="84" y="351"/>
+<use href="#leaf" x="66" y="331"/>
+<use href="#leaf" x="91" y="354"/>
+<use href="#leaf" x="67" y="317"/>
+<use href="#leaf" x="101" y="365"/>
+<use href="#leaf" x="106" y="335"/>
+<use href="#leaf" x="73" y="319"/>
+<use href="#leaf" x="59" y="362"/>
+<use href="#leaf" x="60" y="342"/>
+<use href="#leaf" x="50" y="313"/>
+<use href="#leaf" x="123" y="320"/>
+<use href="#leaf" x="75" y="304"/>
+<use href="#leaf" x="57" y="318"/>
+<use href="#leaf" x="101" y="347"/>
+<use href="#leaf" x="88" y="330"/>
+<use href="#leaf" x="138" y="342"/>
+<use href="#leaf" x="53" y="322"/>
+<use href="#leaf" x="89" y="373"/>
+<use href="#leaf" x="57" y="362"/>
+<use href="#leaf" x="128" y="357"/>
+<use href="#leaf" x="70" y="336"/>
+<use href="#leaf" x="52" y="354"/>
+<use href="#leaf" x="78" y="300"/>
+<use href="#leaf" x="79" y="342"/>
+<use href="#leaf" x="90" y="320"/>
+<use href="#leaf" x="77" y="331"/>
+<use href="#leaf" x="87" y="298"/>
+<use href="#leaf" x="138" y="328"/>
+<use href="#leaf" x="89" y="368"/>
+<use href="#leaf" x="92" y="365"/>
+<use href="#leaf" x="87" y="335"/>
+<use href="#leaf" x="60" y="324"/>
+<use href="#leaf" x="88" y="344"/>
+<use href="#leaf" x="92" y="377"/>
+<use href="#leaf" x="108" y="297"/>
+<use href="#leaf" x="132" y="325"/>
+<use href="#leaf" x="88" y="338"/>
+<use href="#leaf" x="114" y="298"/>
+<use href="#leaf" x="112" y="331"/>
+<use href="#leaf" x="124" y="327"/>
+<use href="#leaf" x="121" y="316"/>
+<use href="#leaf" x="111" y="370"/>
+<use href="#leaf" x="115" y="360"/>
+<use href="#leaf" x="89" y="303"/>
+<use href="#leaf" x="121" y="334"/>
+<use href="#leaf" x="132" y="318"/>
+<use href="#leaf" x="69" y="330"/>
+<use href="#leaf" x="46" y="330"/>
+<use href="#leaf" x="54" y="321"/>
+<use href="#leaf" x="106" y="351"/>
+<use href="#leaf" x="108" y="299"/>
+<use href="#leaf" x="84" y="297"/>
+<use href="#leaf" x="124" y="321"/>
+<use href="#leaf" x="86" y="335"/>
+<use href="#leaf" x="102" y="305"/>
+<use href="#leaf" x="87" y="303"/>
+<use href="#leaf" x="106" y="302"/>
+<use href="#leaf" x="83" y="297"/>
+<use href="#leaf" x="52" y="327"/>
+<use href="#leaf" x="77" y="326"/>
+<use href="#leaf" x="80" y="367"/>
+<use href="#leaf" x="82" y="310"/>
+<use href="#leaf" x="98" y="359"/>
+<circle cx="150" cy="292" r="45" fill="#dadfd7" stroke="none"/>
+<use href="#leaf" x="182" y="310"/>
+<use href="#leaf" x="100" y="302"/>
+<use href="#leaf" x="140" y="257"/>
+<use href="#leaf" x="118" y="315"/>
+<use href="#leaf" x="169" y="291"/>
+<use href="#leaf" x="141" y="250"/>
+<use href="#leaf" x="148" y="249"/>
+<use href="#leaf" x="152" y="252"/>
+<use href="#leaf" x="107" y="306"/>
+<use href="#leaf" x="118" y="319"/>
+<use href="#leaf" x="140" y="294"/>
+<use href="#leaf" x="152" y="333"/>
+<use href="#leaf" x="147" y="281"/>
+<use href="#leaf" x="167" y="313"/>
+<use href="#leaf" x="101" y="302"/>
+<use href="#leaf" x="103" y="283"/>
+<use href="#leaf" x="108" y="314"/>
+<use href="#leaf" x="170" y="327"/>
+<use href="#leaf" x="144" y="284"/>
+<use href="#leaf" x="171" y="314"/>
+<use href="#leaf" x="107" y="304"/>
+<use href="#leaf" x="155" y="252"/>
+<use href="#leaf" x="116" y="318"/>
+<use href="#leaf" x="167" y="289"/>
+<use href="#leaf" x="131" y="270"/>
+<use href="#leaf" x="144" y="285"/>
+<use href="#leaf" x="164" y="286"/>
+<use href="#leaf" x="161" y="254"/>
+<use href="#leaf" x="116" y="304"/>
+<use href="#leaf" x="122" y="270"/>
+<use href="#leaf" x="164" y="329"/>
+<use href="#leaf" x="126" y="293"/>
+<use href="#leaf" x="123" y="327"/>
+<use href="#leaf" x="161" y="330"/>
+<use href="#leaf" x="141" y="334"/>
+<use href="#leaf" x="125" y="289"/>
+<use href="#leaf" x="172" y="276"/>
+<use href="#leaf" x="170" y="306"/>
+<use href="#leaf" x="112" y="296"/>
+<use href="#leaf" x="145" y="324"/>
+<use href="#leaf" x="126" y="311"/>
+<use href="#leaf" x="149" y="302"/>
+<use href="#leaf" x="139" y="336"/>
+<use href="#leaf" x="183" y="293"/>
+<use href="#leaf" x="128" y="274"/>
+<use href="#leaf" x="120" y="275"/>
+<use href="#leaf" x="175" y="284"/>
+<use href="#leaf" x="143" y="327"/>
+<use href="#leaf" x="156" y="297"/>
+<use href="#leaf" x="116" y="299"/>
+<use href="#leaf" x="159" y="325"/>
+<use href="#leaf" x="121" y="323"/>
+<use href="#leaf" x="128" y="289"/>
+<use href="#leaf" x="179" y="313"/>
+<use href="#leaf" x="166" y="324"/>
+<use href="#leaf" x="107" y="291"/>
+<use href="#leaf" x="148" y="308"/>
+<use href="#leaf" x="133" y="264"/>
+<use href="#leaf" x="177" y="304"/>
+<use href="#leaf" x="178" y="265"/>
+<use href="#leaf" x="120" y="315"/>
+<use href="#leaf" x="142" y="309"/>
+<use href="#leaf" x="102" y="308"/>
+<use href="#leaf" x="164" y="271"/>
+<use href="#leaf" x="135" y="290"/>
+<use href="#leaf" x="176" y="292"/>
+<use href="#leaf" x="136" y="258"/>
+<use href="#leaf" x="161" y="326"/>
+<use href="#leaf" x="130" y="298"/>
+<use href="#leaf" x="152" y="273"/>
+<use href="#leaf" x="100" y="280"/>
+<use href="#leaf" x="116" y="270"/>
+<use href="#leaf" x="124" y="297"/>
+<use href="#leaf" x="125" y="274"/>
+<use href="#leaf" x="176" y="276"/>
+<use href="#leaf" x="137" y="267"/>
+<use href="#leaf" x="173" y="267"/>
+<use href="#leaf" x="122" y="317"/>
+<use href="#leaf" x="156" y="275"/>
+<use href="#leaf" x="121" y="325"/>
+<use href="#leaf" x="109" y="287"/>
+<use href="#leaf" x="171" y="307"/>
+<use href="#leaf" x="107" y="292"/>
+<use href="#leaf" x="139" y="327"/>
+<use href="#leaf" x="157" y="253"/>
+<use href="#leaf" x="144" y="300"/>
+<use href="#leaf" x="155" y="282"/>
+<use href="#leaf" x="114" y="268"/>
+<circle cx="619" cy="296" r="45" fill="#dadfd7" stroke="none"/>
+<use href="#leaf" x="622" y="264"/>
+<use href="#leaf" x="650" y="316"/>
+<use href="#leaf" x="624" y="260"/>
+<use href="#leaf" x="574" y="274"/>
+<use href="#leaf" x="612" y="307"/>
+<use href="#leaf" x="623" y="261"/>
+<use href="#leaf" x="600" y="285"/>
+<use href="#leaf" x="592" y="273"/>
+<use href="#leaf" x="621" y="322"/>
+<use href="#leaf" x="641" y="279"/>
+<use href="#leaf" x="616" y="328"/>
+<use href="#leaf" x="642" y="321"/>
+<use href="#leaf" x="584" y="293"/>
+<use href="#leaf" x="594" y="261"/>
+<use href="#leaf" x="616" y="305"/>
+<use href="#leaf" x="624" y="258"/>
+<use href="#leaf" x="596" y="331"/>
+<use href="#leaf" x="627" y="329"/>
+<use href="#leaf" x="633" y="331"/>
+<use href="#leaf" x="606" y="292"/>
+<use href="#leaf" x="616" y="255"/>
+<use href="#leaf" x="595" y="262"/>
+<use href="#leaf" x="594" y="282"/>
+<use href="#leaf" x="592" y="324"/>
+<use href="#leaf" x="591" y="327"/>
+<use href="#leaf" x="608" y="310"/>
+<use href="#leaf" x="628" y="329"/>
+<use href="#leaf" x="584" y="317"/>
+<use href="#leaf" x="645" y="276"/>
+<use href="#leaf" x="611" y="260"/>
+<use href="#leaf" x="632" y="305"/>
+<use href="#leaf" x="610" y="276"/>
+<use href="#leaf" x="613" y="330"/>
+<use href="#leaf" x="609" y="274"/>
+<use href="#leaf" x="575" y="286"/>
+<use href="#leaf" x="589" y="286"/>
+<use href="#leaf" x="595" y="309"/>
+<use href="#leaf" x="613" y="258"/>
+<use href="#leaf" x="639" y="329"/>
+<use href="#leaf" x="651" y="318"/>
+<use href="#leaf" x="605" y="292"/>
+<use href="#leaf" x="619" y="267"/>
+<use href="#leaf" x="641" y="317"/>
+<use href="#leaf" x="605" y="278"/>
+<use href="#leaf" x="641" y="323"/>
+<use href="#leaf" x="635" y="261"/>
+<use href="#leaf" x="614" y="293"/>
+<use href="#leaf" x="625" y="309"/>
+<use href="#leaf" x="656" y="300"/>
+<use href="#leaf" x="604" y="304"/>
+<use href="#leaf" x="657" y="300"/>
+<use href="#leaf" x="619" y="297"/>
+<use href="#leaf" x="646" y="278"/>
+<use href="#leaf" x="612" y="279"/>
+<use href="#leaf" x="601" y="283"/>
+<use href="#leaf" x="580" y="282"/>
+<use href="#leaf" x="627" y="271"/>
+<use href="#leaf" x="622" y="304"/>
+<use href="#leaf" x="588" y="275"/>
+<use href="#leaf" x="647" y="296"/>
+<use href="#leaf" x="588" y="277"/>
+<use href="#leaf" x="615" y="278"/>
+<use href="#leaf" x="640" y="273"/>
+<use href="#leaf" x="644" y="285"/>
+<use href="#leaf" x="628" y="304"/>
+<use href="#leaf" x="634" y="313"/>
+<use href="#leaf" x="596" y="281"/>
+<use href="#leaf" x="627" y="305"/>
+<use href="#leaf" x="569" y="303"/>
+<use href="#leaf" x="623" y="319"/>
+<use href="#leaf" x="619" y="263"/>
+<use href="#leaf" x="631" y="317"/>
+<use href="#leaf" x="651" y="278"/>
+<use href="#leaf" x="612" y="337"/>
+<use href="#leaf" x="648" y="317"/>
+<use href="#leaf" x="592" y="315"/>
+<use href="#leaf" x="629" y="314"/>
+<use href="#leaf" x="641" y="281"/>
+<use href="#leaf" x="583" y="265"/>
+<use href="#leaf" x="592" y="267"/>
+<use href="#leaf" x="645" y="278"/>
+<use href="#leaf" x="630" y="303"/>
+<use href="#leaf" x="593" y="309"/>
+<use href="#leaf" x="603" y="331"/>
+<use href="#leaf" x="598" y="281"/>
+<use href="#leaf" x="584" y="270"/>
+<use href="#leaf" x="648" y="322"/>
+<use href="#leaf" x="607" y="321"/>
+<circle cx="666" cy="333" r="50" fill="#dadfd7" stroke="none"/>
+<use href="#leaf" x="653" y="301"/>
+<use href="#leaf" x="647" y="301"/>
+<use href="#leaf" x="634" y="336"/>
+<use href="#leaf" x="694" y="349"/>
+<use href="#leaf" x="661" y="325"/>
+<use href="#leaf" x="651" y="298"/>
+<use href="#leaf" x="664" y="296"/>
+<use href="#leaf" x="681" y="302"/>
+<use href="#leaf" x="639" y="354"/>
+<use href="#leaf" x="683" y="320"/>
+<use href="#leaf" x="636" y="309"/>
+<use href="#leaf" x="698" y="357"/>
+<use href="#leaf" x="651" y="294"/>
+<use href="#leaf" x="680" y="292"/>
+<use href="#leaf" x="664" y="353"/>
+<use href="#leaf" x="641" y="360"/>
+<use href="#leaf" x="617" y="327"/>
+<use href="#leaf" x="686" y="373"/>
+<use href="#leaf" x="696" y="341"/>
+<use href="#leaf" x="661" y="349"/>
+<use href="#leaf" x="630" y="340"/>
+<use href="#leaf" x="633" y="350"/>
+<use href="#leaf" x="671" y="380"/>
+<use href="#leaf" x="623" y="348"/>
+<use href="#leaf" x="636" y="345"/>
+<use href="#leaf" x="700" y="324"/>
+<use href="#leaf" x="704" y="327"/>
+<use href="#leaf" x="642" y="325"/>
+<use href="#leaf" x="636" y="347"/>
+<use href="#leaf" x="613" y="320"/>
+<use href="#leaf" x="624" y="310"/>
+<use href="#leaf" x="688" y="318"/>
+<use href="#leaf" x="618" y="312"/>
+<use href="#leaf" x="622" y="306"/>
+<use href="#leaf" x="652" y="333"/>
+<use href="#leaf" x="685" y="340"/>
+<use href="#leaf" x="657" y="321"/>
+<use href="#leaf" x="647" y="375"/>
+<use href="#leaf" x="674" y="341"/>
+<use href="#leaf" x="620" y="348"/>
+<use href="#leaf" x="644" y="299"/>
+<use href="#leaf" x="636" y="298"/>
+<use href="#leaf" x="675" y="328"/>
+<use href="#leaf" x="644" y="352"/>
+<use href="#leaf" x="617" y="323"/>
+<use href="#leaf" x="671" y="301"/>
+<use href="#leaf" x="650" y="315"/>
+<use href="#leaf" x="644" y="316"/>
+<use href="#leaf" x="682" y="295"/>
+<use href="#leaf" x="660" y="360"/>
+<use href="#leaf" x="664" y="317"/>
+<use href="#leaf" x="664" y="301"/>
+<use href="#leaf" x="647" y="318"/>
+<use href="#leaf" x="662" y="337"/>
+<use href="#leaf" x="682" y="303"/>
+<use href="#leaf" x="642" y="345"/>
+<use href="#leaf" x="667" y="371"/>
+<use href="#leaf" x="708" y="333"/>
+<use href="#leaf" x="636" y="291"/>
+<use href="#leaf" x="678" y="363"/>
+<use href="#leaf" x="636" y="324"/>
+<use href="#leaf" x="665" y="302"/>
+<use href="#leaf" x="675" y="286"/>
+<use href="#leaf" x="628" y="341"/>
+<use href="#leaf" x="671" y="326"/>
+<use href="#leaf" x="685" y="343"/>
+<use href="#leaf" x="666" y="346"/>
+<use href="#leaf" x="636" y="315"/>
+<use href="#leaf" x="659" y="363"/>
+<use href="#leaf" x="688" y="359"/>
+<use href="#leaf" x="689" y="373"/>
+<use href="#leaf" x="641" y="347"/>
+<use href="#leaf" x="675" y="313"/>
+<use href="#leaf" x="669" y="330"/>
+<use href="#leaf" x="665" y="383"/>
+<use href="#leaf" x="635" y="366"/>
+<use href="#leaf" x="704" y="350"/>
+<use href="#leaf" x="697" y="359"/>
+<use href="#leaf" x="706" y="344"/>
+<use href="#leaf" x="635" y="306"/>
+<use href="#leaf" x="661" y="382"/>
+<use href="#leaf" x="645" y="328"/>
+<use href="#leaf" x="658" y="292"/>
+<use href="#leaf" x="656" y="345"/>
+<use href="#leaf" x="676" y="321"/>
+<use href="#leaf" x="667" y="364"/>
+<use href="#leaf" x="654" y="310"/>
+<use href="#leaf" x="620" y="314"/>
+<use href="#leaf" x="677" y="308"/>
+<use href="#leaf" x="625" y="305"/>
+<use href="#leaf" x="631" y="306"/>
+<use href="#leaf" x="684" y="322"/>
+<use href="#leaf" x="701" y="339"/>
+<use href="#leaf" x="707" y="339"/>
+<use href="#leaf" x="679" y="347"/>
+<use href="#leaf" x="642" y="347"/>
+<use href="#leaf" x="697" y="335"/>
+<use href="#leaf" x="661" y="358"/>
+<use href="#leaf" x="676" y="288"/>
+<use href="#leaf" x="620" y="313"/>
+<use href="#leaf" x="675" y="319"/>
+<use href="#leaf" x="673" y="333"/>
+<use href="#leaf" x="636" y="322"/>
+<use href="#leaf" x="656" y="315"/>
+<use href="#leaf" x="687" y="374"/>
+<use href="#leaf" x="650" y="359"/>
+<use href="#leaf" x="669" y="297"/>
+<use href="#leaf" x="666" y="326"/>
+<use href="#leaf" x="629" y="364"/>
+<rect x="136" y="275" width="488" height="181" fill="#faf8f1"/>
+<rect x="136" y="275" width="488" height="181" fill="url(#brick)"/>
+<rect x="156" y="314" width="30" height="91" fill="#dadfd7"/>
+<rect x="160" y="319" width="22" height="83" fill="#183748"/>
+<path d="M161 327h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M161 335h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M161 343h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M161 351h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M161 359h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M161 367h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M161 375h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M161 383h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M161 391h20" stroke="#faf8f1" stroke-width=".8"/>
+<rect x="153" y="307" width="36" height="6" fill="#faf8f1"/>
+<rect x="153" y="404" width="36" height="5" fill="#faf8f1"/>
+<rect x="202" y="314" width="30" height="91" fill="#dadfd7"/>
+<rect x="206" y="319" width="22" height="83" fill="#183748"/>
+<path d="M207 327h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M207 335h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M207 343h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M207 351h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M207 359h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M207 367h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M207 375h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M207 383h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M207 391h20" stroke="#faf8f1" stroke-width=".8"/>
+<rect x="199" y="307" width="36" height="6" fill="#faf8f1"/>
+<rect x="199" y="404" width="36" height="5" fill="#faf8f1"/>
+<rect x="528" y="314" width="30" height="91" fill="#dadfd7"/>
+<rect x="532" y="319" width="22" height="83" fill="#183748"/>
+<path d="M533 327h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M533 335h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M533 343h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M533 351h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M533 359h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M533 367h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M533 375h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M533 383h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M533 391h20" stroke="#faf8f1" stroke-width=".8"/>
+<rect x="525" y="307" width="36" height="6" fill="#faf8f1"/>
+<rect x="525" y="404" width="36" height="5" fill="#faf8f1"/>
+<rect x="574" y="314" width="30" height="91" fill="#dadfd7"/>
+<rect x="578" y="319" width="22" height="83" fill="#183748"/>
+<path d="M579 327h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M579 335h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M579 343h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M579 351h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M579 359h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M579 367h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M579 375h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M579 383h20" stroke="#faf8f1" stroke-width=".8"/>
+<path d="M579 391h20" stroke="#faf8f1" stroke-width=".8"/>
+<rect x="571" y="307" width="36" height="6" fill="#faf8f1"/>
+<rect x="571" y="404" width="36" height="5" fill="#faf8f1"/>
+<rect x="128" y="277" width="504" height="9" fill="#dadfd7"/>
+<rect x="132" y="286" width="496" height="6" fill="url(#h)"/>
+<rect x="121" y="268" width="518" height="8" fill="#faf8f1"/>
+<rect x="128" y="417" width="504" height="9" fill="#dadfd7"/>
+<rect x="128" y="448" width="504" height="9" fill="#dadfd7"/>
+<rect x="230" y="223" width="300" height="207" fill="#dadfd7"/>
+<rect x="230" y="223" width="300" height="207" fill="url(#h)"/>
+<rect x="242" y="292" width="36" height="132" fill="#faf8f1"/>
+<rect x="246" y="296" width="28" height="128" fill="#183748"/>
+<rect x="248" y="300" width="24" height="25" fill="url(#h)"/>
+<rect x="248" y="330" width="24" height="25" fill="url(#h)"/>
+<rect x="248" y="360" width="24" height="25" fill="url(#h)"/>
+<rect x="248" y="390" width="24" height="25" fill="url(#h)"/>
+<rect x="244" y="249" width="32" height="30" fill="#183748"/>
+<rect x="248" y="253" width="24" height="22" fill="url(#h)"/>
+<rect x="302" y="292" width="36" height="132" fill="#faf8f1"/>
+<rect x="306" y="296" width="28" height="128" fill="#183748"/>
+<rect x="308" y="300" width="24" height="25" fill="url(#h)"/>
+<rect x="308" y="330" width="24" height="25" fill="url(#h)"/>
+<rect x="308" y="360" width="24" height="25" fill="url(#h)"/>
+<rect x="308" y="390" width="24" height="25" fill="url(#h)"/>
+<rect x="304" y="249" width="32" height="30" fill="#183748"/>
+<rect x="308" y="253" width="24" height="22" fill="url(#h)"/>
+<rect x="362" y="292" width="36" height="132" fill="#faf8f1"/>
+<rect x="366" y="296" width="28" height="128" fill="#183748"/>
+<rect x="368" y="300" width="24" height="25" fill="url(#h)"/>
+<rect x="368" y="330" width="24" height="25" fill="url(#h)"/>
+<rect x="368" y="360" width="24" height="25" fill="url(#h)"/>
+<rect x="368" y="390" width="24" height="25" fill="url(#h)"/>
+<rect x="364" y="249" width="32" height="30" fill="#183748"/>
+<rect x="368" y="253" width="24" height="22" fill="url(#h)"/>
+<rect x="422" y="292" width="36" height="132" fill="#faf8f1"/>
+<rect x="426" y="296" width="28" height="128" fill="#183748"/>
+<rect x="428" y="300" width="24" height="25" fill="url(#h)"/>
+<rect x="428" y="330" width="24" height="25" fill="url(#h)"/>
+<rect x="428" y="360" width="24" height="25" fill="url(#h)"/>
+<rect x="428" y="390" width="24" height="25" fill="url(#h)"/>
+<rect x="424" y="249" width="32" height="30" fill="#183748"/>
+<rect x="428" y="253" width="24" height="22" fill="url(#h)"/>
+<rect x="482" y="292" width="36" height="132" fill="#faf8f1"/>
+<rect x="486" y="296" width="28" height="128" fill="#183748"/>
+<rect x="488" y="300" width="24" height="25" fill="url(#h)"/>
+<rect x="488" y="330" width="24" height="25" fill="url(#h)"/>
+<rect x="488" y="360" width="24" height="25" fill="url(#h)"/>
+<rect x="488" y="390" width="24" height="25" fill="url(#h)"/>
+<rect x="484" y="249" width="32" height="30" fill="#183748"/>
+<rect x="488" y="253" width="24" height="22" fill="url(#h)"/>
+<use href="#col" x="230" y="234"/>
+<use href="#col" x="290" y="234"/>
+<use href="#col" x="350" y="234"/>
+<use href="#col" x="410" y="234"/>
+<use href="#col" x="470" y="234"/>
+<use href="#col" x="530" y="234"/>
+<rect x="205" y="189" width="350" height="37" fill="#faf8f1"/>
+<rect x="200" y="192" width="360" height="7" fill="#dadfd7"/>
+<rect x="203" y="199" width="354" height="5" fill="url(#h)"/>
+<rect x="201" y="222" width="358" height="5" fill="#dadfd7"/>
+<rect x="204" y="227" width="352" height="3" fill="#faf8f1"/>
+<rect x="212" y="204" width="4" height="4" fill="#183748"/>
+<rect x="219" y="204" width="4" height="4" fill="#183748"/>
+<rect x="226" y="204" width="4" height="4" fill="#183748"/>
+<rect x="233" y="204" width="4" height="4" fill="#183748"/>
+<rect x="240" y="204" width="4" height="4" fill="#183748"/>
+<rect x="247" y="204" width="4" height="4" fill="#183748"/>
+<rect x="254" y="204" width="4" height="4" fill="#183748"/>
+<rect x="261" y="204" width="4" height="4" fill="#183748"/>
+<rect x="268" y="204" width="4" height="4" fill="#183748"/>
+<rect x="275" y="204" width="4" height="4" fill="#183748"/>
+<rect x="282" y="204" width="4" height="4" fill="#183748"/>
+<rect x="289" y="204" width="4" height="4" fill="#183748"/>
+<rect x="296" y="204" width="4" height="4" fill="#183748"/>
+<rect x="303" y="204" width="4" height="4" fill="#183748"/>
+<rect x="310" y="204" width="4" height="4" fill="#183748"/>
+<rect x="317" y="204" width="4" height="4" fill="#183748"/>
+<rect x="324" y="204" width="4" height="4" fill="#183748"/>
+<rect x="331" y="204" width="4" height="4" fill="#183748"/>
+<rect x="338" y="204" width="4" height="4" fill="#183748"/>
+<rect x="345" y="204" width="4" height="4" fill="#183748"/>
+<rect x="352" y="204" width="4" height="4" fill="#183748"/>
+<rect x="359" y="204" width="4" height="4" fill="#183748"/>
+<rect x="366" y="204" width="4" height="4" fill="#183748"/>
+<rect x="373" y="204" width="4" height="4" fill="#183748"/>
+<rect x="380" y="204" width="4" height="4" fill="#183748"/>
+<rect x="387" y="204" width="4" height="4" fill="#183748"/>
+<rect x="394" y="204" width="4" height="4" fill="#183748"/>
+<rect x="401" y="204" width="4" height="4" fill="#183748"/>
+<rect x="408" y="204" width="4" height="4" fill="#183748"/>
+<rect x="415" y="204" width="4" height="4" fill="#183748"/>
+<rect x="422" y="204" width="4" height="4" fill="#183748"/>
+<rect x="429" y="204" width="4" height="4" fill="#183748"/>
+<rect x="436" y="204" width="4" height="4" fill="#183748"/>
+<rect x="443" y="204" width="4" height="4" fill="#183748"/>
+<rect x="450" y="204" width="4" height="4" fill="#183748"/>
+<rect x="457" y="204" width="4" height="4" fill="#183748"/>
+<rect x="464" y="204" width="4" height="4" fill="#183748"/>
+<rect x="471" y="204" width="4" height="4" fill="#183748"/>
+<rect x="478" y="204" width="4" height="4" fill="#183748"/>
+<rect x="485" y="204" width="4" height="4" fill="#183748"/>
+<rect x="492" y="204" width="4" height="4" fill="#183748"/>
+<rect x="499" y="204" width="4" height="4" fill="#183748"/>
+<rect x="506" y="204" width="4" height="4" fill="#183748"/>
+<rect x="513" y="204" width="4" height="4" fill="#183748"/>
+<rect x="520" y="204" width="4" height="4" fill="#183748"/>
+<rect x="527" y="204" width="4" height="4" fill="#183748"/>
+<rect x="534" y="204" width="4" height="4" fill="#183748"/>
+<rect x="541" y="204" width="4" height="4" fill="#183748"/>
+<rect x="548" y="204" width="4" height="4" fill="#183748"/>
+<path d="M210 211 L550 211" stroke-width="0.6"/>
+<path d="M210 218 L550 218" stroke-width="0.6"/>
+<path d="M183 192L380 95L577 192Z" fill="#faf8f1" stroke-width="2"/>
+<path d="M192 191L380 100L568 191Z" fill="url(#h)"/>
+<path d="M209 189L380 108L551 189Z" fill="#faf8f1"/>
+<path d="M229 185L380 115L531 185Z" fill="url(#brick)"/>
+<circle cx="380" cy="154" r="24" fill="#faf8f1"/><circle cx="380" cy="154" r="20" fill="url(#h)"/>
+<path transform="rotate(0 380 154)" d="M380 154v17" />
+<path transform="rotate(15 380 154)" d="M380 154v17" />
+<path transform="rotate(30 380 154)" d="M380 154v17" />
+<path transform="rotate(45 380 154)" d="M380 154v17" />
+<path transform="rotate(60 380 154)" d="M380 154v17" />
+<path transform="rotate(75 380 154)" d="M380 154v17" />
+<path transform="rotate(90 380 154)" d="M380 154v17" />
+<path transform="rotate(105 380 154)" d="M380 154v17" />
+<path transform="rotate(120 380 154)" d="M380 154v17" />
+<path transform="rotate(135 380 154)" d="M380 154v17" />
+<path transform="rotate(150 380 154)" d="M380 154v17" />
+<path transform="rotate(165 380 154)" d="M380 154v17" />
+<path transform="rotate(180 380 154)" d="M380 154v17" />
+<path transform="rotate(195 380 154)" d="M380 154v17" />
+<path transform="rotate(210 380 154)" d="M380 154v17" />
+<path transform="rotate(225 380 154)" d="M380 154v17" />
+<path transform="rotate(240 380 154)" d="M380 154v17" />
+<path transform="rotate(255 380 154)" d="M380 154v17" />
+<path transform="rotate(270 380 154)" d="M380 154v17" />
+<path transform="rotate(285 380 154)" d="M380 154v17" />
+<path transform="rotate(300 380 154)" d="M380 154v17" />
+<path transform="rotate(315 380 154)" d="M380 154v17" />
+<path transform="rotate(330 380 154)" d="M380 154v17" />
+<path transform="rotate(345 380 154)" d="M380 154v17" />
+<rect x="201" y="426" width="358" height="7" fill="#dadfd7"/>
+<path d="M201 428 L559 428" stroke-width="0.65"/>
+<rect x="191" y="433" width="378" height="7" fill="#faf8f1"/>
+<path d="M191 435 L569 435" stroke-width="0.65"/>
+<rect x="181" y="440" width="398" height="7" fill="#dadfd7"/>
+<path d="M181 442 L579 442" stroke-width="0.65"/>
+<rect x="171" y="447" width="418" height="7" fill="#faf8f1"/>
+<path d="M171 449 L589 449" stroke-width="0.65"/>
+<rect x="161" y="454" width="438" height="7" fill="#dadfd7"/>
+<path d="M161 456 L599 456" stroke-width="0.65"/>
+<rect x="151" y="461" width="458" height="7" fill="#faf8f1"/>
+<path d="M151 463 L609 463" stroke-width="0.65"/>
+<rect x="141" y="468" width="478" height="7" fill="#dadfd7"/>
+<path d="M141 470 L619 470" stroke-width="0.65"/>
+<circle cx="80" cy="413" r="45" fill="#dadfd7" stroke="none"/>
+<use href="#leaf" x="66" y="389"/>
+<use href="#leaf" x="115" y="406"/>
+<use href="#leaf" x="78" y="382"/>
+<use href="#leaf" x="102" y="397"/>
+<use href="#leaf" x="71" y="381"/>
+<use href="#leaf" x="54" y="386"/>
+<use href="#leaf" x="40" y="420"/>
+<use href="#leaf" x="112" y="394"/>
+<use href="#leaf" x="107" y="391"/>
+<use href="#leaf" x="114" y="429"/>
+<use href="#leaf" x="84" y="432"/>
+<use href="#leaf" x="67" y="402"/>
+<use href="#leaf" x="103" y="397"/>
+<use href="#leaf" x="109" y="401"/>
+<use href="#leaf" x="92" y="438"/>
+<use href="#leaf" x="97" y="377"/>
+<use href="#leaf" x="57" y="434"/>
+<use href="#leaf" x="43" y="432"/>
+<use href="#leaf" x="112" y="408"/>
+<use href="#leaf" x="62" y="374"/>
+<use href="#leaf" x="96" y="400"/>
+<use href="#leaf" x="102" y="380"/>
+<use href="#leaf" x="104" y="436"/>
+<use href="#leaf" x="55" y="449"/>
+<use href="#leaf" x="87" y="383"/>
+<use href="#leaf" x="74" y="375"/>
+<use href="#leaf" x="39" y="409"/>
+<use href="#leaf" x="70" y="427"/>
+<use href="#leaf" x="54" y="444"/>
+<use href="#leaf" x="40" y="421"/>
+<use href="#leaf" x="54" y="435"/>
+<use href="#leaf" x="78" y="440"/>
+<use href="#leaf" x="100" y="444"/>
+<use href="#leaf" x="68" y="455"/>
+<use href="#leaf" x="63" y="420"/>
+<use href="#leaf" x="54" y="440"/>
+<use href="#leaf" x="59" y="403"/>
+<use href="#leaf" x="45" y="392"/>
+<use href="#leaf" x="47" y="382"/>
+<use href="#leaf" x="73" y="401"/>
+<use href="#leaf" x="50" y="407"/>
+<use href="#leaf" x="59" y="434"/>
+<use href="#leaf" x="95" y="421"/>
+<use href="#leaf" x="60" y="385"/>
+<use href="#leaf" x="103" y="419"/>
+<use href="#leaf" x="49" y="381"/>
+<use href="#leaf" x="44" y="393"/>
+<use href="#leaf" x="70" y="376"/>
+<use href="#leaf" x="42" y="405"/>
+<use href="#leaf" x="38" y="393"/>
+<use href="#leaf" x="57" y="393"/>
+<use href="#leaf" x="73" y="385"/>
+<use href="#leaf" x="47" y="424"/>
+<use href="#leaf" x="71" y="392"/>
+<use href="#leaf" x="50" y="427"/>
+<use href="#leaf" x="72" y="394"/>
+<use href="#leaf" x="108" y="419"/>
+<use href="#leaf" x="102" y="415"/>
+<use href="#leaf" x="86" y="415"/>
+<use href="#leaf" x="70" y="384"/>
+<use href="#leaf" x="65" y="404"/>
+<use href="#leaf" x="40" y="389"/>
+<use href="#leaf" x="48" y="442"/>
+<use href="#leaf" x="52" y="402"/>
+<use href="#leaf" x="86" y="440"/>
+<use href="#leaf" x="68" y="457"/>
+<use href="#leaf" x="42" y="394"/>
+<use href="#leaf" x="73" y="386"/>
+<use href="#leaf" x="50" y="421"/>
+<use href="#leaf" x="53" y="424"/>
+<use href="#leaf" x="79" y="408"/>
+<use href="#leaf" x="70" y="427"/>
+<use href="#leaf" x="110" y="435"/>
+<use href="#leaf" x="32" y="426"/>
+<use href="#leaf" x="57" y="442"/>
+<use href="#leaf" x="95" y="448"/>
+<use href="#leaf" x="76" y="431"/>
+<use href="#leaf" x="82" y="404"/>
+<use href="#leaf" x="63" y="383"/>
+<use href="#leaf" x="115" y="409"/>
+<use href="#leaf" x="44" y="384"/>
+<use href="#leaf" x="75" y="392"/>
+<use href="#leaf" x="65" y="398"/>
+<use href="#leaf" x="44" y="388"/>
+<use href="#leaf" x="74" y="430"/>
+<use href="#leaf" x="83" y="426"/>
+<use href="#leaf" x="93" y="387"/>
+<use href="#leaf" x="66" y="375"/>
+<circle cx="130" cy="423" r="44" fill="#dadfd7" stroke="none"/>
+<use href="#leaf" x="117" y="442"/>
+<use href="#leaf" x="101" y="391"/>
+<use href="#leaf" x="81" y="413"/>
+<use href="#leaf" x="152" y="412"/>
+<use href="#leaf" x="135" y="407"/>
+<use href="#leaf" x="150" y="448"/>
+<use href="#leaf" x="150" y="456"/>
+<use href="#leaf" x="149" y="425"/>
+<use href="#leaf" x="117" y="394"/>
+<use href="#leaf" x="158" y="397"/>
+<use href="#leaf" x="148" y="415"/>
+<use href="#leaf" x="145" y="417"/>
+<use href="#leaf" x="154" y="438"/>
+<use href="#leaf" x="154" y="421"/>
+<use href="#leaf" x="143" y="395"/>
+<use href="#leaf" x="162" y="410"/>
+<use href="#leaf" x="89" y="418"/>
+<use href="#leaf" x="135" y="445"/>
+<use href="#leaf" x="101" y="411"/>
+<use href="#leaf" x="115" y="436"/>
+<use href="#leaf" x="120" y="429"/>
+<use href="#leaf" x="126" y="411"/>
+<use href="#leaf" x="155" y="413"/>
+<use href="#leaf" x="104" y="417"/>
+<use href="#leaf" x="121" y="459"/>
+<use href="#leaf" x="163" y="437"/>
+<use href="#leaf" x="94" y="413"/>
+<use href="#leaf" x="107" y="446"/>
+<use href="#leaf" x="146" y="418"/>
+<use href="#leaf" x="103" y="396"/>
+<use href="#leaf" x="131" y="426"/>
+<use href="#leaf" x="109" y="450"/>
+<use href="#leaf" x="110" y="451"/>
+<use href="#leaf" x="90" y="424"/>
+<use href="#leaf" x="120" y="460"/>
+<use href="#leaf" x="126" y="427"/>
+<use href="#leaf" x="128" y="455"/>
+<use href="#leaf" x="83" y="417"/>
+<use href="#leaf" x="133" y="401"/>
+<use href="#leaf" x="125" y="398"/>
+<use href="#leaf" x="112" y="458"/>
+<use href="#leaf" x="139" y="432"/>
+<use href="#leaf" x="97" y="442"/>
+<use href="#leaf" x="156" y="427"/>
+<use href="#leaf" x="136" y="441"/>
+<use href="#leaf" x="137" y="383"/>
+<use href="#leaf" x="89" y="420"/>
+<use href="#leaf" x="143" y="460"/>
+<use href="#leaf" x="142" y="443"/>
+<use href="#leaf" x="139" y="395"/>
+<use href="#leaf" x="138" y="461"/>
+<use href="#leaf" x="142" y="407"/>
+<use href="#leaf" x="134" y="389"/>
+<use href="#leaf" x="159" y="403"/>
+<use href="#leaf" x="119" y="465"/>
+<use href="#leaf" x="139" y="388"/>
+<use href="#leaf" x="141" y="405"/>
+<use href="#leaf" x="148" y="438"/>
+<use href="#leaf" x="108" y="443"/>
+<use href="#leaf" x="134" y="460"/>
+<use href="#leaf" x="147" y="410"/>
+<use href="#leaf" x="134" y="386"/>
+<use href="#leaf" x="146" y="454"/>
+<use href="#leaf" x="130" y="411"/>
+<use href="#leaf" x="112" y="425"/>
+<use href="#leaf" x="118" y="416"/>
+<use href="#leaf" x="130" y="445"/>
+<use href="#leaf" x="101" y="440"/>
+<use href="#leaf" x="104" y="385"/>
+<use href="#leaf" x="102" y="447"/>
+<use href="#leaf" x="124" y="434"/>
+<use href="#leaf" x="111" y="432"/>
+<use href="#leaf" x="156" y="433"/>
+<use href="#leaf" x="132" y="444"/>
+<use href="#leaf" x="121" y="397"/>
+<use href="#leaf" x="122" y="398"/>
+<use href="#leaf" x="110" y="435"/>
+<use href="#leaf" x="131" y="400"/>
+<use href="#leaf" x="116" y="414"/>
+<use href="#leaf" x="88" y="424"/>
+<use href="#leaf" x="114" y="390"/>
+<use href="#leaf" x="94" y="394"/>
+<use href="#leaf" x="120" y="411"/>
+<use href="#leaf" x="118" y="462"/>
+<circle cx="182" cy="448" r="28" fill="#dadfd7" stroke="none"/>
+<use href="#leaf" x="173" y="435"/>
+<use href="#leaf" x="153" y="455"/>
+<use href="#leaf" x="182" y="473"/>
+<use href="#leaf" x="180" y="422"/>
+<use href="#leaf" x="178" y="452"/>
+<use href="#leaf" x="168" y="444"/>
+<use href="#leaf" x="153" y="444"/>
+<use href="#leaf" x="180" y="467"/>
+<use href="#leaf" x="164" y="464"/>
+<use href="#leaf" x="155" y="451"/>
+<use href="#leaf" x="164" y="456"/>
+<use href="#leaf" x="173" y="453"/>
+<use href="#leaf" x="177" y="448"/>
+<use href="#leaf" x="153" y="459"/>
+<use href="#leaf" x="187" y="430"/>
+<use href="#leaf" x="179" y="444"/>
+<use href="#leaf" x="174" y="454"/>
+<use href="#leaf" x="162" y="447"/>
+<use href="#leaf" x="186" y="468"/>
+<use href="#leaf" x="181" y="441"/>
+<use href="#leaf" x="172" y="456"/>
+<use href="#leaf" x="168" y="425"/>
+<use href="#leaf" x="156" y="430"/>
+<use href="#leaf" x="163" y="457"/>
+<use href="#leaf" x="175" y="449"/>
+<use href="#leaf" x="187" y="433"/>
+<use href="#leaf" x="148" y="442"/>
+<use href="#leaf" x="155" y="435"/>
+<use href="#leaf" x="150" y="456"/>
+<use href="#leaf" x="176" y="445"/>
+<use href="#leaf" x="174" y="452"/>
+<use href="#leaf" x="197" y="444"/>
+<use href="#leaf" x="150" y="438"/>
+<use href="#leaf" x="191" y="433"/>
+<circle cx="654" cy="407" r="55" fill="#dadfd7" stroke="none"/>
+<use href="#leaf" x="695" y="390"/>
+<use href="#leaf" x="628" y="373"/>
+<use href="#leaf" x="617" y="400"/>
+<use href="#leaf" x="644" y="406"/>
+<use href="#leaf" x="651" y="448"/>
+<use href="#leaf" x="660" y="391"/>
+<use href="#leaf" x="650" y="419"/>
+<use href="#leaf" x="635" y="439"/>
+<use href="#leaf" x="606" y="403"/>
+<use href="#leaf" x="675" y="387"/>
+<use href="#leaf" x="682" y="392"/>
+<use href="#leaf" x="626" y="432"/>
+<use href="#leaf" x="628" y="448"/>
+<use href="#leaf" x="641" y="358"/>
+<use href="#leaf" x="651" y="395"/>
+<use href="#leaf" x="647" y="406"/>
+<use href="#leaf" x="657" y="436"/>
+<use href="#leaf" x="695" y="395"/>
+<use href="#leaf" x="611" y="392"/>
+<use href="#leaf" x="635" y="416"/>
+<use href="#leaf" x="606" y="380"/>
+<use href="#leaf" x="639" y="409"/>
+<use href="#leaf" x="655" y="359"/>
+<use href="#leaf" x="669" y="374"/>
+<use href="#leaf" x="689" y="436"/>
+<use href="#leaf" x="680" y="391"/>
+<use href="#leaf" x="666" y="357"/>
+<use href="#leaf" x="625" y="427"/>
+<use href="#leaf" x="621" y="453"/>
+<use href="#leaf" x="651" y="429"/>
+<use href="#leaf" x="604" y="378"/>
+<use href="#leaf" x="697" y="386"/>
+<use href="#leaf" x="649" y="442"/>
+<use href="#leaf" x="654" y="372"/>
+<use href="#leaf" x="673" y="359"/>
+<use href="#leaf" x="631" y="414"/>
+<use href="#leaf" x="643" y="374"/>
+<use href="#leaf" x="596" y="419"/>
+<use href="#leaf" x="595" y="426"/>
+<use href="#leaf" x="647" y="436"/>
+<use href="#leaf" x="619" y="404"/>
+<use href="#leaf" x="620" y="386"/>
+<use href="#leaf" x="626" y="448"/>
+<use href="#leaf" x="643" y="446"/>
+<use href="#leaf" x="594" y="421"/>
+<use href="#leaf" x="634" y="412"/>
+<use href="#leaf" x="638" y="426"/>
+<use href="#leaf" x="619" y="379"/>
+<use href="#leaf" x="619" y="388"/>
+<use href="#leaf" x="690" y="397"/>
+<use href="#leaf" x="669" y="434"/>
+<use href="#leaf" x="701" y="403"/>
+<use href="#leaf" x="631" y="426"/>
+<use href="#leaf" x="640" y="366"/>
+<use href="#leaf" x="621" y="360"/>
+<use href="#leaf" x="691" y="383"/>
+<use href="#leaf" x="685" y="386"/>
+<use href="#leaf" x="626" y="382"/>
+<use href="#leaf" x="618" y="412"/>
+<use href="#leaf" x="605" y="416"/>
+<use href="#leaf" x="600" y="403"/>
+<use href="#leaf" x="655" y="440"/>
+<use href="#leaf" x="596" y="403"/>
+<use href="#leaf" x="633" y="363"/>
+<use href="#leaf" x="632" y="367"/>
+<use href="#leaf" x="643" y="444"/>
+<use href="#leaf" x="654" y="362"/>
+<use href="#leaf" x="678" y="369"/>
+<use href="#leaf" x="640" y="373"/>
+<use href="#leaf" x="614" y="437"/>
+<use href="#leaf" x="692" y="413"/>
+<use href="#leaf" x="612" y="373"/>
+<use href="#leaf" x="688" y="372"/>
+<use href="#leaf" x="639" y="386"/>
+<use href="#leaf" x="632" y="438"/>
+<use href="#leaf" x="636" y="427"/>
+<use href="#leaf" x="620" y="362"/>
+<use href="#leaf" x="654" y="380"/>
+<use href="#leaf" x="637" y="459"/>
+<use href="#leaf" x="671" y="444"/>
+<use href="#leaf" x="652" y="435"/>
+<use href="#leaf" x="638" y="360"/>
+<use href="#leaf" x="602" y="424"/>
+<use href="#leaf" x="677" y="439"/>
+<use href="#leaf" x="693" y="430"/>
+<use href="#leaf" x="626" y="422"/>
+<use href="#leaf" x="627" y="359"/>
+<use href="#leaf" x="641" y="379"/>
+<use href="#leaf" x="645" y="363"/>
+<use href="#leaf" x="605" y="390"/>
+<use href="#leaf" x="641" y="407"/>
+<use href="#leaf" x="679" y="418"/>
+<use href="#leaf" x="659" y="431"/>
+<use href="#leaf" x="615" y="373"/>
+<use href="#leaf" x="611" y="394"/>
+<use href="#leaf" x="599" y="417"/>
+<use href="#leaf" x="662" y="416"/>
+<use href="#leaf" x="628" y="421"/>
+<use href="#leaf" x="684" y="380"/>
+<use href="#leaf" x="671" y="374"/>
+<use href="#leaf" x="659" y="377"/>
+<use href="#leaf" x="628" y="458"/>
+<use href="#leaf" x="642" y="360"/>
+<use href="#leaf" x="639" y="433"/>
+<use href="#leaf" x="698" y="412"/>
+<use href="#leaf" x="609" y="435"/>
+<use href="#leaf" x="665" y="427"/>
+<use href="#leaf" x="653" y="389"/>
+<use href="#leaf" x="676" y="375"/>
+<use href="#leaf" x="638" y="372"/>
+<use href="#leaf" x="637" y="398"/>
+<use href="#leaf" x="629" y="375"/>
+<use href="#leaf" x="619" y="383"/>
+<use href="#leaf" x="655" y="426"/>
+<use href="#leaf" x="608" y="396"/>
+<use href="#leaf" x="663" y="392"/>
+<use href="#leaf" x="649" y="360"/>
+<use href="#leaf" x="637" y="378"/>
+<use href="#leaf" x="617" y="434"/>
+<use href="#leaf" x="631" y="458"/>
+<use href="#leaf" x="665" y="453"/>
+<use href="#leaf" x="612" y="373"/>
+<use href="#leaf" x="644" y="418"/>
+<use href="#leaf" x="628" y="401"/>
+<use href="#leaf" x="607" y="439"/>
+<use href="#leaf" x="637" y="377"/>
+<use href="#leaf" x="606" y="429"/>
+<use href="#leaf" x="649" y="374"/>
+<use href="#leaf" x="629" y="366"/>
+<use href="#leaf" x="622" y="441"/>
+<use href="#leaf" x="615" y="409"/>
+<use href="#leaf" x="630" y="369"/>
+<circle cx="602" cy="438" r="32" fill="#dadfd7" stroke="none"/>
+<use href="#leaf" x="608" y="430"/>
+<use href="#leaf" x="620" y="433"/>
+<use href="#leaf" x="601" y="422"/>
+<use href="#leaf" x="609" y="460"/>
+<use href="#leaf" x="611" y="415"/>
+<use href="#leaf" x="598" y="417"/>
+<use href="#leaf" x="576" y="457"/>
+<use href="#leaf" x="605" y="417"/>
+<use href="#leaf" x="594" y="426"/>
+<use href="#leaf" x="578" y="435"/>
+<use href="#leaf" x="579" y="431"/>
+<use href="#leaf" x="586" y="454"/>
+<use href="#leaf" x="582" y="455"/>
+<use href="#leaf" x="583" y="448"/>
+<use href="#leaf" x="584" y="452"/>
+<use href="#leaf" x="568" y="423"/>
+<use href="#leaf" x="580" y="458"/>
+<use href="#leaf" x="606" y="433"/>
+<use href="#leaf" x="583" y="427"/>
+<use href="#leaf" x="603" y="422"/>
+<use href="#leaf" x="599" y="407"/>
+<use href="#leaf" x="591" y="461"/>
+<use href="#leaf" x="569" y="434"/>
+<use href="#leaf" x="602" y="445"/>
+<use href="#leaf" x="591" y="421"/>
+<use href="#leaf" x="593" y="458"/>
+<use href="#leaf" x="584" y="440"/>
+<use href="#leaf" x="582" y="428"/>
+<use href="#leaf" x="598" y="469"/>
+<use href="#leaf" x="607" y="446"/>
+<use href="#leaf" x="619" y="437"/>
+<use href="#leaf" x="586" y="435"/>
+<use href="#leaf" x="607" y="444"/>
+<use href="#leaf" x="584" y="412"/>
+<use href="#leaf" x="585" y="463"/>
+<use href="#leaf" x="585" y="448"/>
+<use href="#leaf" x="601" y="463"/>
+<use href="#leaf" x="603" y="421"/>
+<use href="#leaf" x="597" y="456"/>
+<use href="#leaf" x="608" y="450"/>
+<use href="#leaf" x="567" y="442"/>
+<use href="#leaf" x="582" y="427"/>
+<use href="#leaf" x="566" y="443"/>
+<use href="#leaf" x="600" y="462"/>
+<use href="#leaf" x="595" y="435"/>
+<circle cx="705" cy="439" r="32" fill="#dadfd7" stroke="none"/>
+<use href="#leaf" x="685" y="411"/>
+<use href="#leaf" x="679" y="422"/>
+<use href="#leaf" x="680" y="440"/>
+<use href="#leaf" x="679" y="429"/>
+<use href="#leaf" x="707" y="469"/>
+<use href="#leaf" x="718" y="464"/>
+<use href="#leaf" x="683" y="436"/>
+<use href="#leaf" x="722" y="452"/>
+<use href="#leaf" x="719" y="461"/>
+<use href="#leaf" x="690" y="464"/>
+<use href="#leaf" x="697" y="466"/>
+<use href="#leaf" x="695" y="427"/>
+<use href="#leaf" x="685" y="429"/>
+<use href="#leaf" x="698" y="418"/>
+<use href="#leaf" x="709" y="442"/>
+<use href="#leaf" x="717" y="421"/>
+<use href="#leaf" x="697" y="464"/>
+<use href="#leaf" x="699" y="443"/>
+<use href="#leaf" x="691" y="431"/>
+<use href="#leaf" x="725" y="426"/>
+<use href="#leaf" x="720" y="450"/>
+<use href="#leaf" x="703" y="454"/>
+<use href="#leaf" x="715" y="440"/>
+<use href="#leaf" x="689" y="420"/>
+<use href="#leaf" x="705" y="447"/>
+<use href="#leaf" x="722" y="444"/>
+<use href="#leaf" x="715" y="415"/>
+<use href="#leaf" x="724" y="440"/>
+<use href="#leaf" x="684" y="418"/>
+<use href="#leaf" x="709" y="415"/>
+<use href="#leaf" x="686" y="415"/>
+<use href="#leaf" x="682" y="437"/>
+<use href="#leaf" x="682" y="464"/>
+<use href="#leaf" x="695" y="417"/>
+<use href="#leaf" x="705" y="430"/>
+<use href="#leaf" x="683" y="431"/>
+<use href="#leaf" x="701" y="469"/>
+<use href="#leaf" x="693" y="428"/>
+<use href="#leaf" x="679" y="462"/>
+<use href="#leaf" x="705" y="440"/>
+<use href="#leaf" x="701" y="456"/>
+<use href="#leaf" x="691" y="419"/>
+<use href="#leaf" x="715" y="437"/>
+<use href="#leaf" x="706" y="434"/>
+<use href="#leaf" x="695" y="435"/>
+<circle cx="48" cy="445" r="25" fill="#dadfd7" stroke="none"/>
+<use href="#leaf" x="43" y="445"/>
+<use href="#leaf" x="29" y="425"/>
+<use href="#leaf" x="45" y="464"/>
+<use href="#leaf" x="25" y="457"/>
+<use href="#leaf" x="53" y="460"/>
+<use href="#leaf" x="60" y="461"/>
+<use href="#leaf" x="30" y="442"/>
+<use href="#leaf" x="57" y="445"/>
+<use href="#leaf" x="33" y="467"/>
+<use href="#leaf" x="34" y="467"/>
+<use href="#leaf" x="34" y="455"/>
+<use href="#leaf" x="41" y="454"/>
+<use href="#leaf" x="27" y="429"/>
+<use href="#leaf" x="37" y="431"/>
+<use href="#leaf" x="46" y="457"/>
+<use href="#leaf" x="23" y="440"/>
+<use href="#leaf" x="43" y="431"/>
+<use href="#leaf" x="53" y="456"/>
+<use href="#leaf" x="45" y="424"/>
+<use href="#leaf" x="34" y="463"/>
+<use href="#leaf" x="44" y="447"/>
+<use href="#leaf" x="36" y="459"/>
+<use href="#leaf" x="43" y="442"/>
+<use href="#leaf" x="42" y="455"/>
+<use href="#leaf" x="48" y="460"/>
+<use href="#leaf" x="57" y="426"/>
+<use href="#leaf" x="36" y="460"/>
+<path d="M68 487 L112 487" stroke-width="0.8"/>
+<path d="M231 474 L265 474" stroke-width="1.3"/>
+<path d="M316 485 L380 485" stroke-width="0.55"/>
+<path d="M595 489 L634 489" stroke-width="0.55"/>
+<path d="M529 482 L632 482" stroke-width="0.8"/>
+<path d="M540 480 L592 480" stroke-width="0.8"/>
+<path d="M526 490 L586 490" stroke-width="0.8"/>
+<path d="M236 487 L314 487" stroke-width="0.55"/>
+<path d="M504 478 L594 478" stroke-width="0.8"/>
+<path d="M412 477 L494 477" stroke-width="1.3"/>
+<path d="M158 493 L217 493" stroke-width="1.3"/>
+<path d="M70 482 L161 482" stroke-width="0.8"/>
+<path d="M609 489 L653 489" stroke-width="1.3"/>
+<path d="M376 484 L420 484" stroke-width="1.3"/>
+<path d="M267 479 L363 479" stroke-width="1.3"/>
+<path d="M560 478 L642 478" stroke-width="0.55"/>
+<path d="M270 474 L362 474" stroke-width="1.3"/>
+<path d="M22 491 L116 491" stroke-width="0.55"/>
+<path d="M52 488 L125 488" stroke-width="0.55"/>
+<path d="M622 475 L647 475" stroke-width="0.8"/>
+<path d="M279 487 L359 487" stroke-width="1.3"/>
+<path d="M414 485 L486 485" stroke-width="1.3"/>
+<path d="M207 473 L301 473" stroke-width="0.55"/>
+<path d="M271 491 L303 491" stroke-width="1.3"/>
+<path d="M232 480 L267 480" stroke-width="0.8"/>
+<path d="M107 493 L170 493" stroke-width="1.3"/>
+<path d="M230 491 L303 491" stroke-width="1.3"/>
+<path d="M559 474 L633 474" stroke-width="0.8"/>
+<path d="M531 475 L597 475" stroke-width="1.3"/>
+<path d="M58 486 L160 486" stroke-width="0.55"/>
+<path d="M437 476 L486 476" stroke-width="0.8"/>
+<path d="M497 490 L538 490" stroke-width="1.3"/>
+<path d="M331 481 L388 481" stroke-width="0.8"/>
+<path d="M534 475 L598 475" stroke-width="0.8"/>
+<path d="M567 478 L670 478" stroke-width="0.55"/>
+<path d="M199 483 L264 483" stroke-width="0.8"/>
+<path d="M346 480 L436 480" stroke-width="0.8"/>
+<path d="M596 478 L641 478" stroke-width="0.55"/>
+<path d="M79 474 L140 474" stroke-width="1.3"/>
+<path d="M178 473 L235 473" stroke-width="0.55"/>
+<path d="M50 473 L724 473" stroke-width="2"/>
+</svg>
