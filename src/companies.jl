@@ -7,6 +7,7 @@ function companies()
         ("posco2.svg","POSCO International","Audit client"),
         ("jaypee.jpg","Jaiprakash Associates","Audit client"),
         ("julia.png","JuliaHealth","Research"),
+        ("numfocus.png","NumFOCUS","JuliaHealth grant funder"),
         ("cwc3.png","Central Warehousing Corporation","Audit client"),
         ("","BLG International","Audit client"),
         ("safex.png","Hindustan Glass Works","Audit client"),
