@@ -68,8 +68,11 @@
 </section>
 <section class="firms" aria-labelledby="firmtitle">
 <div class="wrap barline"><h2 class="label" id="firmtitle">Experience &amp; audit clients</h2>
-<button type="button" id="motion" aria-controls="logos">Pause</button></div>
-<div class="window"><div id="logos">{{companies}}</div></div>
+<div class="logo-controls">
+<button type="button" id="motion" aria-controls="logos">Pause</button>
+<button type="button" id="toggle-logos" aria-controls="logo-panel" aria-expanded="true" aria-label="Hide logo carousel">Hide</button>
+</div></div>
+<div class="window" id="logo-panel"><div id="logos">{{companies}}</div></div>
 <script>
 const motion = document.getElementById('motion');
 const track = document.getElementById('logos');
@@ -79,6 +82,16 @@ function setPause(paused) {
   motion.textContent = paused ? 'Play' : 'Pause';
   motion.setAttribute('aria-label', motion.textContent + ' logo carousel');
 }
+const toggleLogos = document.getElementById('toggle-logos');
+const logoPanel = document.getElementById('logo-panel');
+toggleLogos.onclick = () => {
+  const hide = !logoPanel.hidden;
+  logoPanel.hidden = hide;
+  motion.hidden = hide;
+  toggleLogos.setAttribute('aria-expanded', String(!hide));
+  toggleLogos.textContent = hide ? 'Show' : 'Hide';
+  toggleLogos.setAttribute('aria-label', toggleLogos.textContent + ' logo carousel');
+};
 setPause(media.matches);
 motion.onclick = () => setPause(track.style.animationPlayState === 'running');
 media.onchange = () => setPause(media.matches);
